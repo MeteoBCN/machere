@@ -172,6 +172,20 @@ footer{background:var(--dark);padding:80px 70px 44px}
 .foot-bot a{color:rgba(201,169,110,.4);text-decoration:none}
 .foot-bot a:hover{color:var(--gold)}
 
+/* LISTA DE PRECIOS */
+.precios{padding:30px 24px 60px;max-width:1200px;margin:0 auto}
+.precios-title{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,48px);font-weight:300;text-align:center;margin-bottom:36px}
+.precios-title em{color:var(--gold)}
+.precios-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:start}
+.precio-card{border:1px solid var(--gold);padding:28px 24px;background:#fff}
+.precio-card h3{font-family:'Playfair Display',serif;font-size:24px;font-weight:400;color:var(--gold2);text-align:center}
+.precio-card h4{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;margin-top:24px}
+.precio-card p{font-size:13px;line-height:1.6;margin-top:6px;color:#4a4039}
+.precio-card ul{list-style:none;margin-top:8px}
+.precio-card li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dotted var(--gold);font-size:14px}
+.precio-card li b{font-weight:500;white-space:nowrap}
+.precio-card .precios-nota{margin-top:16px}
+
 /* REVEAL */
 .rv{opacity:0;transform:translateY(28px);transition:opacity .85s ease,transform .85s ease}
 .rv.in{opacity:1;transform:translateY(0)}
@@ -327,6 +341,25 @@ footer{background:var(--dark);padding:80px 70px 44px}
   <img src="pweb1.jpg" alt="Promoción 1" onclick="abrirFoto(this.src)">
   <img src="pweb2.jpg" alt="Promoción 2" onclick="abrirFoto(this.src)">
 </div>
+
+<!-- LISTA DE PRECIOS -->
+<section class="precios" id="precios">
+  <h2 class="precios-title">Lista de <em>precios.</em></h2>
+  <div class="precios-grid">
+    <div class="precio-card">
+      <h3>Color y Alisados</h3>
+      <h4>Color</h4><p>Lavar + Champú de tratamiento + Hidratación + Peinado</p><ul><li><span>Color</span><b>desde 34,99 €</b></li></ul><h4>Combo: Tinte de raíz + Peinado</h4><p>Lavado + Champú + Hidratación</p><ul><li><span>Corto</span><b>39,99 €</b></li><li><span>Medio</span><b>47,99 €</b></li><li><span>Largo</span><b>56,99 €</b></li></ul><h4>Alisado Brasileño orgánico</h4><p>Para todo tipo de cabello: con mechas, dañados, teñidos, decolorados...</p><ul><li><span>Corto</span><b>129,99 €</b></li><li><span>Medio</span><b>159,99 €</b></li><li><span>Largo</span><b>179,99 €</b></li></ul><p class="precios-nota"><strong>Suplemento:</strong> Cabello extralargo, afro o con mucha cantidad tiene un coste adicional de 20 € a 30 € (casos complejos consultar presupuesto en el centro).</p>
+    </div>
+    <div class="precio-card">
+      <h3>Mechas</h3>
+      <h4>Mechas Plata / Balayage - Californiana</h4><p>Lavar + Champú de tratamiento + Mechas + Matiz + Hidratación + Peinado</p><ul><li><span>Corto</span><b>desde 79,99 €</b></li><li><span>Medio</span><b>desde 114,99 €</b></li><li><span>Largo</span><b>desde 139,99 €</b></li></ul>
+    </div>
+    <div class="precio-card">
+      <h3>Cortes y Peinados</h3>
+      <h4>Cortes</h4><p>Incluye lavado + champú + crema hidratante</p><ul><li><span>Corte Dama</span><b>25 €</b></li><li><span>Corte Tendencia</span><b>30 €</b></li></ul><h4>Peinado</h4><ul><li><span>Corto</span><b>14,99 €</b></li><li><span>Medio</span><b>19,99 €</b></li><li><span>Largo</span><b>24,99 €</b></li></ul><h4>Combos: Corte + Peinado</h4><ul><li><span>Corto</span><b>35,99 €</b></li><li><span>Medio</span><b>39,99 €</b></li><li><span>Largo</span><b>46,99 €</b></li></ul>
+    </div>
+  </div>
+</section>
 
 <!-- FONDO OSCURO Y FOTO GRANDE (OCULTO POR DEFECTO) -->
 <div id="visor-foto" onclick="cerrarFoto()">
