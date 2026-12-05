@@ -43,7 +43,7 @@ nav{position:sticky;top:0;left:0;right:0;z-index:200;padding:24px 70px;display:f
 /* HERO */
 .hero{display:flex;position:relative;overflow:hidden;background:var(--cream);margin-top:0}
 .hero-left{display:flex;flex-direction:column;justify-content:center;padding:00px 80px 80px 80px;position:relative;z-index:2;width:100%}
-.hero-title{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,52px);font-weight:300;line-height:1.15;color:var(--dark);margin-top:20px;margin-bottom:36px;opacity:0;animation:up .9s ease .5s forwards}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,52px);font-weight:300;line-height:1.15;color:var(--dark);margin-top:40px;margin-bottom:36px;opacity:0;animation:up .9s ease .5s forwards}
 .hero-title em{display:block;font-style:italic;color:var(--gold)}
 .hero-body{font-family:'Open Sans',serif;font-style:italic;font-size:16px;color:#1F1005;line-height:1.9;font-weight:300;max-width:380px;margin-bottom:56px;letter-spacing:.04em;opacity:0;animation:up .9s ease .7s forwards}
 .hero-titles{list-style:none;margin:-20px 0 0;padding:0;opacity:0;animation:up .9s ease .9s forwards}
@@ -57,7 +57,7 @@ nav{position:sticky;top:0;left:0;right:0;z-index:200;padding:24px 70px;display:f
 .btn-secondary::after{content:'';width:40px;height:1px;background:var(--dark);transition:width .35s}
 .btn-secondary:hover{gap:22px;color:var(--gold)}
 .btn-secondary:hover::after{width:52px;background:var(--gold)}
-.hero-logo{display:block;width:220px;max-width:60%;height:auto;margin:32px 0 0}
+.carousel-logo{position:absolute;left:24px;bottom:16px;z-index:2;width:clamp(90px,14vw,180px);height:auto;filter:drop-shadow(0 0 8px rgba(255,255,255,.7)) drop-shadow(0 4px 10px rgba(0,0,0,.4))}
 /* CARRUSEL */
 .carousel{position:relative;width:100%;overflow:hidden;background:var(--dark);pointer-events:none;user-select:none}
 .carousel-track{display:flex;transition:transform .9s ease;will-change:transform}
@@ -228,6 +228,8 @@ footer{background:var(--dark);padding:80px 70px 44px}
   .logo-img{width:46px;height:46px}
   .logo-text span{display:block}
 
+  .carousel-logo{left:12px;bottom:10px}
+
   /* Hero: single column, image as background */
   .hero{
     grid-template-columns:1fr;
@@ -308,6 +310,7 @@ footer{background:var(--dark);padding:80px 70px 44px}
 
 <!-- CARRUSEL -->
 <section class="carousel" id="carousel" aria-label="Carrusel de imágenes">
+  <img src="logopeluqueria.png" alt="Logo Ritual Esthetic &amp; Hair" class="carousel-logo">
   <div class="carousel-track">
     <div class="carousel-slide"><img src="car1.jpg" alt="Imagen 1" draggable="false"></div>
     <div class="carousel-slide"><img src="car2.jpg" alt="Imagen 2" draggable="false"></div>
@@ -319,7 +322,6 @@ footer{background:var(--dark);padding:80px 70px 44px}
 <!-- HERO -->
 <section class="hero">
   <div class="hero-left">
-    <img src="logopeluqueria.png" alt="Logo Ritual Esthetic &amp; Hair" class="hero-logo">
     <h1 class="hero-title">
       Rituales de belleza<br>
       <em>Peluquería y Estética integral.</em>
