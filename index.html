@@ -200,6 +200,8 @@ body{padding-bottom:72px}
 .precio-card[open]>summary{margin-bottom:6px}
 .srv-t{display:block;font-family:'Playfair Display',serif;font-size:26px;font-weight:400;color:#B8963E;line-height:1.2;margin-bottom:6px}
 
+.srv-video{display:block;width:100%;max-width:520px;aspect-ratio:1/1;object-fit:cover;margin:0 auto 32px;border-radius:8px;background:#1A1714}
+
 /* REVEAL */
 .rv{opacity:0;transform:translateY(28px);transition:opacity .85s ease,transform .85s ease}
 .rv.in{opacity:1;transform:translateY(0)}
@@ -451,6 +453,7 @@ body{padding-bottom:72px}
   <div class="services-head rv">
     <h2 class="services-title">Rituales<br>de <em>peluquería.</em></h2>
   </div>
+  <video class="srv-video" src="video1.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Peluquería en acción"></video>
   <ul class="srv-placeholder" style="color: #000000 !important;">
   <li style="color: #000000 !important;"><strong class="srv-t">Cortes y Peinados:</strong> Desde cortes de tendencia y mantenimiento hasta peinados y recogidos para el día a día o eventos especiales.
     <details class="precio-card fondo-cortes"><summary>Ver tarifas</summary><h4>Cortes</h4><p>Incluye lavado + champú + crema hidratante</p><ul><li><span>Corte Dama</span><b>25 €</b></li><li><span>Corte Tendencia</span><b>30 €</b></li></ul><h4>Peinado</h4><ul><li><span>Corto</span><b>14,99 €</b></li><li><span>Medio</span><b>19,99 €</b></li><li><span>Largo</span><b>24,99 €</b></li></ul><h4>Combos: Corte + Peinado</h4><ul><li><span>Corto</span><b>35,99 €</b></li><li><span>Medio</span><b>39,99 €</b></li><li><span>Largo</span><b>46,99 €</b></li></ul></details>
