@@ -101,13 +101,6 @@ nav{position:relative;left:0;right:0;z-index:200;padding:24px 70px;display:flex;
 .portada-wrap{width:100%;line-height:0;margin:0;padding:0}
 .portada-img{width:100%;height:auto;display:block}
 
-/* GALLERY BAND */
-.gallery{display:grid;grid-template-columns:1fr 1.8fr 1fr;height:480px;gap:3px}
-.gallery-cell{overflow:hidden;position:relative}
-.gallery-cell img{width:100%;height:100%;object-fit:cover;filter:saturate(.8) brightness(.88);transition:all .8s ease}
-.gallery-cell:hover img{filter:saturate(1) brightness(.96);transform:scale(1.05)}
-.gallery-cap{position:absolute;bottom:24px;left:24px;font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.65);font-weight:300}
-
 /* RITUAL */
 .ritual{background:var(--dark);padding:40px 70px;position:relative;overflow:hidden}
 .ritual::before{content:'';position:absolute;top:-180px;right:-180px;width:520px;height:520px;border-radius:50%;border:1px solid rgba(201,169,110,.08)}
@@ -282,10 +275,6 @@ body{padding-bottom:72px}
   .srv:last-child{border-bottom:1px solid var(--border) !important}
   .srv{padding:36px 28px}
 
-  /* Gallery */
-  .gallery{grid-template-columns:1fr;height:auto}
-  .gallery-cell{height:220px}
-
   /* Ritual */
   .ritual{padding:40px 24px}
   .ritual-inner{grid-template-columns:1fr;gap:48px}
@@ -419,22 +408,6 @@ body{padding-bottom:72px}
   }
 </script>
   
-<!-- GALLERY -->
-<div class="gallery">
-  <div class="gallery-cell">
-    <img src="galeria1.png" alt="Tratamiento facial">
-    <span class="gallery-cap">peluquería</span>
-  </div>
-  <div class="gallery-cell">
-    <img src="galeria2.png" alt="Espacio Ritual Esthetic &amp; Hair">
-    <span class="gallery-cap">Tratamientos</span>
-  </div>
-  <div class="gallery-cell">
-    <img src="galeria3.png" alt="Productos alta cosmética">
-    <span class="gallery-cap">Depilación láser</span>
-  </div>
-</div>
-
 <!-- RITUAL EXPERIENCE -->
 <section class="ritual">
   <div class="ritual-inner">
