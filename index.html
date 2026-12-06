@@ -191,12 +191,12 @@ body{padding-bottom:56px}
 .bottom-bar{gap:12px;padding-left:12px;padding-right:12px}
 @media(max-width:720px){.wa-btn{padding:0 14px;font-size:11px;letter-spacing:.1em}}
 
-.precio-card>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:14px 0;font-family:'Playfair Display',serif;font-size:var(--fs-sub);color:#000;font-weight:700}
+.precio-card>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;font-family:'Open Sans',serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);font-weight:400;border-top:0;border-bottom:1px solid rgba(138,106,43,.28);transition:color .3s,border-color .3s}
 .precio-card>summary::-webkit-details-marker{display:none}
-.precio-card>summary::after{color:var(--gold-deep);content:'+';font-size:24px;line-height:1;font-weight:300;transition:transform .3s}
+.precio-card>summary::after{content:'+';color:var(--gold-deep);font-size:20px;line-height:1;font-weight:300}
+.precio-card>summary:hover{color:var(--dark);border-bottom-color:var(--gold-deep)}
 .precio-card[open]>summary::after{content:'−'}
-.precio-card>summary{border-top:0;border-bottom:1px solid var(--gold)}
-.precio-card[open]>summary{margin-bottom:6px}
+.precio-card[open]>summary{margin-bottom:10px}
 .precio-card p.srv-desc{font-size:var(--fs-text);line-height:1.7;margin:4px 0 6px;color:var(--text);font-weight:400}
 .srv-media{position:relative;max-width:520px;margin:0 auto 56px}
 .srv-media .srv-video{margin:0 auto}
