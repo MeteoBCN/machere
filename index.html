@@ -192,7 +192,7 @@ footer{background:var(--dark);padding:80px 70px 44px}
 /* BARRA INFERIOR FIJA */
 body{padding-bottom:72px}
 .bottom-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;height:72px;display:flex;align-items:center;justify-content:center;background:#d1ac66;border-top:1px solid rgba(255,255,255,.3);box-shadow:0 -4px 18px rgba(0,0,0,.15);padding-bottom:env(safe-area-inset-bottom)}
-.wa-btn{border-radius:999px;display:inline-flex;align-items:center;gap:10px;background:#fff;color:#A07840;text-decoration:none;font-size:11px;letter-spacing:.24em;text-transform:uppercase;padding:14px 34px;transition:background .3s,transform .2s}
+.wa-btn{box-sizing:border-box;height:50px;padding-top:0!important;padding-bottom:0!important;flex:1 1 0;max-width:210px;justify-content:center;white-space:nowrap;border-radius:999px;display:inline-flex;align-items:center;gap:10px;background:#fff;color:#A07840;text-decoration:none;font-size:11px;letter-spacing:.24em;text-transform:uppercase;padding:14px 34px;transition:background .3s,transform .2s}
 .wa-btn:hover{background:#FAF6F0;transform:scale(1.03)}
 
 .bottom-bar{gap:12px;padding-left:12px;padding-right:12px}
