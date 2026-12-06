@@ -49,7 +49,7 @@ nav{position:relative;z-index:200;padding:30px 24px;display:flex;align-items:cen
 /* HERO */
 .hero{display:block;position:relative;background:var(--cream)}
 .hero-left{padding:40px 70px;position:relative;z-index:2;width:100%}
-.carousel-caption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:90px 70px 34px;background:linear-gradient(to top,rgba(26,23,20,.78) 0%,rgba(26,23,20,.45) 55%,rgba(26,23,20,0) 100%);color:#fff;pointer-events:none}
+.carousel-caption{position:absolute;left:0;right:0;top:0;z-index:2;padding:34px 70px 90px;background:linear-gradient(to bottom,rgba(26,23,20,.78) 0%,rgba(26,23,20,.45) 55%,rgba(26,23,20,0) 100%);color:#fff;pointer-events:none}
 .services{color:var(--text)}
 .hero-title{font-family:'Playfair Display',serif;font-size:clamp(24px,4vw,46px);font-weight:300;line-height:1.12;color:#fff;margin:0 0 10px;text-shadow:0 2px 14px rgba(0,0,0,.35);opacity:0;animation:up .9s ease .3s forwards}
 .hero-title em{display:block;font-style:italic;color:#E3C88F}
@@ -219,7 +219,7 @@ body{padding-bottom:56px}
 @media(max-width:1100px){
   .nav-links{gap:28px}
   .hero-left{padding:36px 40px}
-  .carousel-caption{padding:80px 40px 28px}
+  .carousel-caption{padding:28px 40px 80px}
   .about{padding:100px 40px;gap:60px}
   .services{padding:40px 40px 100px}
   .services-grid{grid-template-columns:repeat(2,1fr)}
@@ -245,7 +245,7 @@ body{padding-bottom:56px}
   
   /* Hero */
   .hero-left{padding:28px 24px 36px}
-  .carousel-caption{padding:60px 20px 18px}
+  .carousel-caption{padding:20px 20px 56px}
   .hero-titles{grid-template-columns:1fr}
   .hero-titles li:nth-child(2){border-top:0}
 
@@ -301,11 +301,6 @@ body{padding-bottom:56px}
 </style>
 </head>
 <body>
-
-<!-- NAV -->
-<nav id="nav">
-  <a href="#" class="logo"><span class="logo-text">Ritual <span>Esthetic &amp; Hair</span></span></a>
-</nav>
 
 <!-- CARRUSEL -->
 <section class="carousel" id="carousel" aria-label="Carrusel de imágenes">
