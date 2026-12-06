@@ -19,10 +19,11 @@
   --cream:#FAF6F0;
   --ivory:#F2EBE0;
   --gold:#C9A96E;
-  --gold2:#A07840;
+  --gold-deep:#8A6A2B;
+  --gold2:#8A6A2B;
   --dark:#1A1714;
   --charcoal:#2D2926;
-  --muted:#B8963E;
+  --muted:#8A6A2B;
   --border:rgba(201,169,110,0.2);
   --text:#3B2A1A;
   --fs-display:clamp(28px,4vw,46px);
@@ -36,15 +37,15 @@ body{font-family:'Open Sans',serif;background:var(--cream);color:var(--dark);ove
 
 /* NAV */
 nav{position:relative;z-index:200;padding:30px 24px;display:flex;align-items:center;justify-content:center;background:var(--cream);border-bottom:1px solid var(--border)}
-.logo{font-family:'Playfair Display',serif;font-size:clamp(22px,3vw,34px);font-weight:400;letter-spacing:.16em;text-decoration:none;color:#B8963E;text-align:center}
+.logo{font-family:'Playfair Display',serif;font-size:clamp(22px,3vw,34px);font-weight:400;letter-spacing:.16em;text-decoration:none;color:var(--gold-deep);text-align:center}
 .logo{display:flex;align-items:center;gap:14px;min-width:0}
 .logo-img{width:64px;height:64px;object-fit:contain;flex-shrink:0}
-.logo-text span{font-style:italic;color:#C9A96E}
+.logo-text span{font-style:italic;color:var(--gold)}
 .nav-links{display:flex;gap:44px;list-style:none}
-.nav-links a{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#3d2e0f;text-decoration:none;font-weight:400;transition:color .3s}
+.nav-links a{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#3d2e0f;text-decoration:none;font-weight:400;transition:color .3s}
 .nav-links a:hover{color:#fff}
-.nav-cta{font-size:9px;letter-spacing:.24em;text-transform:uppercase;border:1px solid #1A1714;color:#1A1714;padding:11px 26px;text-decoration:none;font-weight:400;transition:all .3s}
-.nav-cta:hover{background:#1A1714;color:#d1ac66}
+.nav-cta{font-size:11px;letter-spacing:.24em;text-transform:uppercase;border:1px solid #1A1714;color:#1A1714;padding:11px 26px;text-decoration:none;font-weight:400;transition:all .3s}
+.nav-cta:hover{background:#1A1714;color:var(--gold)}
 
 /* HERO */
 .hero{display:block;position:relative;background:var(--cream)}
@@ -52,19 +53,19 @@ nav{position:relative;z-index:200;padding:30px 24px;display:flex;align-items:cen
 .carousel-caption{position:absolute;left:0;right:0;top:0;z-index:2;padding:34px 70px 90px;background:linear-gradient(to bottom,rgba(26,23,20,.78) 0%,rgba(26,23,20,.45) 55%,rgba(26,23,20,0) 100%);color:#fff;pointer-events:none}
 .services{color:var(--text)}
 .hero-title{font-family:'Playfair Display',serif;font-size:clamp(24px,4vw,46px);font-weight:300;line-height:1.12;color:#fff;margin:0 0 10px;text-shadow:0 2px 14px rgba(0,0,0,.35);opacity:0;animation:up .9s ease .3s forwards}
-.hero-title em{display:block;font-style:italic;color:#E3C88F}
+.hero-title em{display:block;font-style:italic;color:var(--gold)}
 .caption-sub{font-family:'Open Sans',serif;font-style:normal;font-size:var(--fs-small);font-weight:400;letter-spacing:.03em;line-height:1.6;color:rgba(255,255,255,.95);opacity:0;animation:up .9s ease .5s forwards}
 .hero-body{font-family:'Open Sans',serif;font-style:normal;font-size:var(--fs-text);color:var(--text);line-height:1.8;font-weight:400;margin-bottom:22px;letter-spacing:.02em}
 .hero-titles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
 .hero-titles li{border-bottom:1px solid var(--border)}
 .hero-titles li:nth-child(-n+2){border-top:1px solid var(--border)}
 .hero-titles a{display:flex;align-items:center;font-family:'Playfair Display',serif;font-size:var(--fs-sub);font-weight:400;color:var(--dark);line-height:1.2;padding:14px 0;text-decoration:none;transition:color .3s,padding-left .3s}
-.hero-titles a:hover{color:#B8963E;padding-left:6px}
+.hero-titles a:hover{color:var(--gold-deep);padding-left:6px}
 .hero-titles a::before{content:'—';color:var(--gold);margin-right:12px}
 .hero-btns{display:flex;gap:16px;opacity:0;animation:up .9s ease .9s forwards}
-.btn-primary{font-size:9px;letter-spacing:.26em;text-transform:uppercase;background:var(--gold);color:var(--cream);padding:15px 38px;text-decoration:none;font-weight:400;transition:all .35s}
+.btn-primary{font-size:11px;letter-spacing:.26em;text-transform:uppercase;background:var(--gold);color:var(--cream);padding:15px 38px;text-decoration:none;font-weight:400;transition:all .35s}
 .btn-primary:hover{background:var(--gold2)}
-.btn-secondary{font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:var(--dark);padding:15px 0;text-decoration:none;font-weight:300;display:flex;align-items:center;gap:14px;transition:gap .35s}
+.btn-secondary{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--dark);padding:15px 0;text-decoration:none;font-weight:300;display:flex;align-items:center;gap:14px;transition:gap .35s}
 .btn-secondary::after{content:'';width:40px;height:1px;background:var(--dark);transition:width .35s}
 .btn-secondary:hover{gap:22px;color:var(--gold)}
 .btn-secondary:hover::after{width:52px;background:var(--gold)}
@@ -76,7 +77,7 @@ nav{position:relative;z-index:200;padding:30px 24px;display:flex;align-items:cen
 
 /* ABOUT */
 .about{padding:150px 70px;display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center}
-.section-tag{font-size:9px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);font-weight:300;margin-bottom:28px}
+.section-tag{font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);font-weight:300;margin-bottom:28px}
 .about-title{font-family:'Playfair Display',serif;font-size:clamp(36px,3.8vw,58px);font-weight:300;line-height:1.15;color:var(--dark);margin-bottom:36px}
 .about-title em{font-style:italic;color:var(--gold)}
 .about-body p{font-family:'Open Sans',serif;font-style:italic;font-size:16px;color:var(--muted);line-height:1.9;font-weight:300;letter-spacing:.03em;margin-bottom:20px}
@@ -88,7 +89,7 @@ nav{position:relative;z-index:200;padding:30px 24px;display:flex;align-items:cen
 .services{padding:40px 70px 150px}
 .services-head{text-align:center;margin-bottom:28px}
 .services-title{font-family:'Playfair Display',serif;font-size:var(--fs-display);font-weight:300;color:var(--dark);line-height:1.1}
-.services-title em{font-style:italic;color:#B8963E}
+.services-title em{font-style:italic;color:var(--gold-deep)}
 .services-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--border)}
 .srv{padding:52px 44px;border-right:1px solid var(--border);border-bottom:1px solid var(--border);position:relative;overflow:hidden;transition:background .4s}
 .srv:nth-child(3n){border-right:none}
@@ -100,8 +101,8 @@ nav{position:relative;z-index:200;padding:30px 24px;display:flex;align-items:cen
 .srv h3{font-family:'Playfair Display',serif;font-size:24px;font-weight:400;color:var(--dark);margin-bottom:14px}
 .srv p{font-family:'Open Sans',serif;font-style:italic;font-size:15px;color:var(--muted);line-height:1.85;font-weight:300;margin-bottom:28px}
 .srv-price{font-family:'Playfair Display',serif;font-size:20px;color:var(--gold);font-weight:300}
-.srv-price small{font-family:'Open Sans',serif;font-size:10px;color:var(--muted);font-weight:300;letter-spacing:.1em;margin-left:6px}
-.srv-link{display:inline-flex;align-items:center;gap:10px;margin-top:24px;font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);text-decoration:none;font-weight:300;transition:gap .3s}
+.srv-price small{font-family:'Open Sans',serif;font-size:12px;color:var(--muted);font-weight:300;letter-spacing:.1em;margin-left:6px}
+.srv-link{display:inline-flex;align-items:center;gap:10px;margin-top:24px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);text-decoration:none;font-weight:300;transition:gap .3s}
 .srv-link:hover{gap:18px}
 .srv-link::after{content:'→'}
 
@@ -116,7 +117,7 @@ nav{position:relative;z-index:200;padding:30px 24px;display:flex;align-items:cen
 .ritual-inner{display:grid;grid-template-columns:1fr 1fr;gap:110px;align-items:start;position:relative;z-index:1}
 .ritual .section-tag{color:rgba(201,169,110,.65)}
 .ritual-title{font-family:'Playfair Display',serif;font-size:var(--fs-display);font-weight:300;color:var(--ivory);line-height:1.1;margin-bottom:32px}
-.ritual-title em{font-style:italic;color:#B8963E}
+.ritual-title em{font-style:italic;color:var(--gold)}
 .ritual-body{font-family:'Open Sans',serif;font-style:normal;font-size:var(--fs-text);color:rgba(242,235,224);line-height:1.8;font-weight:300;margin-bottom:0}
 .ritual-steps{display:flex;flex-direction:column}
 .step{display:flex;gap:28px;padding:28px 0;border-bottom:1px solid rgba(201,169,110,.1);align-items:flex-start}
@@ -133,7 +134,7 @@ nav{position:relative;z-index:200;padding:30px 24px;display:flex;align-items:cen
 .cdet{display:flex;gap:18px;align-items:flex-start}
 .cdet-icon{width:38px;height:38px;border:1px solid rgba(201,169,110,0.4);display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .cdet-icon svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:1.3}
-.cdet-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:300;margin-bottom:5px}
+.cdet-label{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:300;margin-bottom:5px}
 .cdet-val{font-family:'Open Sans',serif;font-style:italic;font-size:16px;color:rgba(242,235,224,.75);line-height:1.7;font-weight:300}
 .cdet-val a{font-family:'Open Sans',serif;font-style:italic;color:rgba(242,235,224,.75);text-decoration:none;transition:color .3s}
 .cdet-val a:hover{color:var(--gold)}
@@ -161,13 +162,13 @@ footer{background:var(--dark);padding:80px 70px 44px}
 .soc-link:hover{border-color:var(--gold);background:rgba(201,169,110,.07)}
 .soc-link svg{width:13px;height:13px;stroke:rgba(201,169,110,.55);fill:none;stroke-width:1.5}
 .soc-link:hover svg{stroke:var(--gold)}
-.foot-col h4{font-size:8px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:26px;font-weight:300}
+.foot-col h4{font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:26px;font-weight:300}
 .foot-col ul{list-style:none}
 .foot-col li{margin-bottom:12px}
 .foot-col a{font-family:'Open Sans',serif;font-style:italic;font-size:15px;color:rgba(242,235,224,.38);text-decoration:none;font-weight:300;letter-spacing:.04em;transition:color .3s}
 .foot-col a:hover{color:var(--gold)}
 .foot-bot{display:flex;justify-content:space-between;align-items:center}
-.foot-bot p{font-size:10px;color:rgba(242,235,224,.2);font-weight:300;letter-spacing:.06em}
+.foot-bot p{font-size:12px;color:rgba(242,235,224,.2);font-weight:300;letter-spacing:.06em}
 .foot-bot a{color:rgba(201,169,110,.4);text-decoration:none}
 .foot-bot a:hover{color:var(--gold)}
 
@@ -183,25 +184,42 @@ footer{background:var(--dark);padding:80px 70px 44px}
 
 /* BARRA INFERIOR FIJA */
 body{padding-bottom:56px}
-.bottom-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;height:56px;display:flex;align-items:center;justify-content:center;background:#d1ac66;border-top:1px solid rgba(255,255,255,.3);box-shadow:0 -4px 18px rgba(0,0,0,.15);padding-bottom:env(safe-area-inset-bottom)}
-.wa-btn{box-sizing:border-box;height:40px;padding-top:0!important;padding-bottom:0!important;flex:1 1 0;max-width:210px;justify-content:center;white-space:nowrap;border-radius:999px;display:inline-flex;align-items:center;gap:10px;background:#fff;color:#A07840;text-decoration:none;font-size:11px;letter-spacing:.24em;text-transform:uppercase;padding:14px 34px;transition:background .3s,transform .2s}
+.bottom-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;height:56px;display:flex;align-items:center;justify-content:center;background:var(--gold);border-top:1px solid rgba(255,255,255,.3);box-shadow:0 -4px 18px rgba(0,0,0,.15);padding-bottom:env(safe-area-inset-bottom)}
+.wa-btn{box-sizing:border-box;height:40px;padding-top:0!important;padding-bottom:0!important;flex:1 1 0;max-width:230px;justify-content:center;white-space:nowrap;border-radius:999px;display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--gold-deep);text-decoration:none;font-size:12px;letter-spacing:.18em;text-transform:uppercase;padding:14px 28px;transition:background .3s,transform .2s}
 .wa-btn:hover{background:#FAF6F0;transform:scale(1.03)}
 
 .bottom-bar{gap:12px;padding-left:12px;padding-right:12px}
-@media(max-width:720px){.wa-btn{padding:0 14px;font-size:10px;letter-spacing:.12em}}
+@media(max-width:720px){.wa-btn{padding:0 14px;font-size:11px;letter-spacing:.1em}}
 
 .precio-card>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:14px 0;font-family:'Playfair Display',serif;font-size:var(--fs-sub);color:#000;font-weight:700}
 .precio-card>summary::-webkit-details-marker{display:none}
-.precio-card>summary::after{color:#B8963E;content:'+';font-size:24px;line-height:1;font-weight:300;transition:transform .3s}
+.precio-card>summary::after{color:var(--gold-deep);content:'+';font-size:24px;line-height:1;font-weight:300;transition:transform .3s}
 .precio-card[open]>summary::after{content:'−'}
-.precio-card>summary{border-top:0;border-bottom:1px solid #B8963E}
+.precio-card>summary{border-top:0;border-bottom:1px solid var(--gold)}
 .precio-card[open]>summary{margin-bottom:6px}
 .precio-card p.srv-desc{font-size:var(--fs-text);line-height:1.7;margin:4px 0 6px;color:var(--text);font-weight:400}
 .srv-media{position:relative;max-width:520px;margin:0 auto 56px}
 .srv-media .srv-video{margin:0 auto}
 .srv-badge{position:absolute;left:-22px;bottom:-26px;max-width:80%;background:var(--dark);padding:24px 34px;font-family:'Playfair Display',serif;font-size:var(--fs-title);font-weight:400;line-height:1.3;color:var(--ivory);box-shadow:0 10px 28px rgba(0,0,0,.22)}
 .srv-badge em{font-style:italic;color:var(--gold)}
-.srv-t{display:block;font-family:'Playfair Display',serif;font-size:var(--fs-title);font-weight:400;color:#B8963E;line-height:1.2;margin-bottom:6px}
+/* ── MEJORAS DE DISEÑO ── */
+.hero-cta{display:inline-flex;align-items:center;justify-content:center;margin-top:32px;padding:17px 44px;background:var(--dark);color:var(--ivory);font-size:12px;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;font-weight:400;transition:background .3s,color .3s}
+.hero-cta:hover{background:var(--gold);color:var(--dark)}
+.services--rev{background:var(--ivory);border-top:1px solid var(--border)}
+.srv-foto{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;margin-bottom:18px;background:var(--ivory)}
+.precio-card{interpolate-size:allow-keywords}
+@supports selector(::details-content){
+  .precio-card::details-content{block-size:0;overflow:hidden;transition:block-size .4s ease,content-visibility .4s ease allow-discrete}
+  .precio-card[open]::details-content{block-size:auto}
+}
+@media(min-width:900px){
+  .services{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(48px,7vw,110px);align-items:start;padding:80px max(70px,calc((100% - 1200px)/2)) 120px}
+  .services .srv-media{position:sticky;top:32px;margin:0;max-width:560px;width:100%}
+  .services .srv-media .srv-video{max-width:none;width:100%}
+  .services .srv-placeholder{margin:0;padding-top:8px}
+  .services--rev .srv-media{order:2;justify-self:end}
+}
+.srv-t{display:block;font-family:'Playfair Display',serif;font-size:var(--fs-title);font-weight:400;color:var(--gold-deep);line-height:1.2;margin-bottom:6px}
 
 .srv-video{display:block;width:100%;max-width:520px;aspect-ratio:1/1;object-fit:cover;margin:0 auto 32px;border-radius:8px;background:#1A1714}
 
@@ -209,7 +227,7 @@ body{padding-bottom:56px}
 .srv-lista li:last-child{margin-bottom:0}
 
 .precio-consulta{font-size:var(--fs-text)!important;margin-top:12px!important}
-.precio-consulta a{color:#B8963E;font-weight:600;text-decoration:none}
+.precio-consulta a{color:var(--gold-deep);font-weight:600;text-decoration:none}
 .precio-consulta a:hover{text-decoration:underline}
 
 /* REVEAL */
@@ -248,7 +266,7 @@ body{padding-bottom:56px}
   /* Nav */
   nav{padding:22px 16px}
   .nav-links{display:none}
-  .nav-cta{padding:10px 12px;font-size:8px;flex-shrink:0;margin-left:10px}
+  .nav-cta{padding:10px 12px;letter-spacing:.14em;font-size:11px;flex-shrink:0;margin-left:10px}
   .logo{font-size:20px;letter-spacing:.1em}
 
   
@@ -336,6 +354,7 @@ body{padding-bottom:56px}
       <li class="rv"><a href="#facial">Tratamientos corporales</a></li>
       <li class="rv"><a href="#depilacion">Depilación láser y cera</a></li>
     </ul>
+    <a class="hero-cta rv" href="https://ritualbarber.es/reservar-cita?_gl=1*1xvnsgv*_up*MQ..*_ga*MTM3MzgyMTIxNC4xNzk2NTAyMzY1*_ga_GK1YVSH19P*czE3OTY1MDIzNjQkbzEkZzAkdDE3OTY1MDIzNjQkajYwJGwwJGgw" target="_blank" rel="noopener noreferrer">Reservar cita</a>
   </div>
 </section>
 
@@ -425,16 +444,16 @@ body{padding-bottom:56px}
     <h2 class="srv-badge">Rituales<br>de <em>peluquería.</em></h2>
   </div>
   <ul class="srv-placeholder srv-lista">
-  <li id="cortes" class="rv"><strong class="srv-t">Cortes y Peinados:</strong>
+  <li id="cortes" class="rv"><img class="srv-foto" src="servicio-cortes.jpg" alt="Cortes y peinados" loading="lazy" onerror="this.remove()"><strong class="srv-t">Cortes y Peinados:</strong>
     <details class="precio-card fondo-cortes"><summary>Información y precios</summary><p class="srv-desc">Desde cortes de tendencia y mantenimiento hasta peinados y recogidos para el día a día o eventos especiales.</p><h4>Cortes</h4><p>Incluye lavado + champú + crema hidratante</p><ul><li><span>Corte Dama</span><b>25 €</b></li><li><span>Corte Tendencia</span><b>30 €</b></li></ul><h4>Peinado</h4><ul><li><span>Corto</span><b>14,99 €</b></li><li><span>Medio</span><b>19,99 €</b></li><li><span>Largo</span><b>24,99 €</b></li></ul><h4>Combos: Corte + Peinado</h4><ul><li><span>Corto</span><b>35,99 €</b></li><li><span>Medio</span><b>39,99 €</b></li><li><span>Largo</span><b>46,99 €</b></li></ul></details>
   </li>
-  <li id="coloracion" class="rv"><strong class="srv-t">Coloración:</strong>
+  <li id="coloracion" class="rv"><img class="srv-foto" src="servicio-coloracion.jpg" alt="Coloración" loading="lazy" onerror="this.remove()"><strong class="srv-t">Coloración:</strong>
     <details class="precio-card fondo-color"><summary>Información y precios</summary><p class="srv-desc">Tintes completos, baños de brillo y cobertura de canas con productos que respetan y protegen la fibra capilar.</p><h4>Color</h4><p>Lavar + Champú de tratamiento + Hidratación + Peinado</p><ul><li><span>Color</span><b>desde 34,99 €</b></li></ul><h4>Combo: Tinte de raíz + Peinado</h4><p>Lavado + Champú + Hidratación</p><ul><li><span>Corto</span><b>39,99 €</b></li><li><span>Medio</span><b>47,99 €</b></li><li><span>Largo</span><b>56,99 €</b></li></ul></details>
   </li>
   <li class="rv"><strong class="srv-t">Mechas, Balayage y Californianas:</strong>
     <details class="precio-card fondo-mechas"><summary>Información y precios</summary><p class="srv-desc">Técnicas de iluminación a medida para aportar luz, dimensión y un degradado natural o más marcado según tu gusto.</p><h4>Mechas Plata / Balayage - Californiana</h4><p>Lavar + Champú de tratamiento + Mechas + Matiz + Hidratación + Peinado</p><ul><li><span>Corto</span><b>desde 79,99 €</b></li><li><span>Medio</span><b>desde 114,99 €</b></li><li><span>Largo</span><b>desde 139,99 €</b></li></ul></details>
   </li>
-  <li id="alisado" class="rv"><strong class="srv-t">Alisado Brasileño:</strong>
+  <li id="alisado" class="rv"><img class="srv-foto" src="servicio-alisado.jpg" alt="Alisado brasileño" loading="lazy" onerror="this.remove()"><strong class="srv-t">Alisado Brasileño:</strong>
     <details class="precio-card fondo-alisado"><summary>Información y precios</summary><p class="srv-desc">Tratamiento de queratina para eliminar el encrespamiento, aportar brillo extremo y conseguir un cabello liso, suave y manejable durante meses.</p><h4>Alisado Brasileño orgánico</h4><p>Para todo tipo de cabello: con mechas, dañados, teñidos, decolorados...</p><ul><li><span>Corto</span><b>129,99 €</b></li><li><span>Medio</span><b>159,99 €</b></li><li><span>Largo</span><b>179,99 €</b></li></ul><p class="precios-nota"><strong>Suplemento:</strong> Cabello extralargo, afro o con mucha cantidad tiene un coste adicional de 20 € a 30 € (casos complejos consultar presupuesto en el centro).</p></details>
   </li>
   <li class="rv"><strong class="srv-t">Extensiones de Cabello:</strong>
@@ -444,7 +463,7 @@ body{padding-bottom:56px}
 </section>
 
 <!-- SERVICES 2 -->
-<section class="services" id="estetica">
+<section class="services services--rev" id="estetica">
   <div class="srv-media rv">
     <video class="srv-video" src="video2.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Estética en acción"></video>
     <h2 class="srv-badge">Rituales<br>de <em>estética.</em></h2>
@@ -456,7 +475,7 @@ body{padding-bottom:56px}
   <li class="rv"><strong class="srv-t">Laminado de Cejas y Visagismo con Henna:</strong>
     <details class="precio-card"><summary>Información y precios</summary><p class="srv-desc">Alisa, define y da forma a tus cejas según las facciones de tu rostro, rellenando huecos de forma natural y duradera.</p><p class="precio-consulta">Consultar en el centro o <a href="https://wa.me/34641455553?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20Laminado%20de%20Cejas%20y%20Visagismo%20con%20Henna" target="_blank" rel="noopener">contactar por WhatsApp</a>.</p></details>
   </li>
-  <li id="micropigmentacion" class="rv"><strong class="srv-t">Micropigmentación y Microblading:</strong>
+  <li id="micropigmentacion" class="rv"><img class="srv-foto" src="servicio-micropigmentacion.jpg" alt="Micropigmentación y microblading" loading="lazy" onerror="this.remove()"><strong class="srv-t">Micropigmentación y Microblading:</strong>
     <details class="precio-card"><summary>Información y precios</summary><p class="srv-desc">Pigmentación semipermanente para definir y dar forma a tus cejas, labios y párpados (eyeliner), con trazos pelo a pelo en las cejas y un acabado natural que te ahorra tiempo cada día.</p><p class="precio-consulta">Consultar en el centro o <a href="https://wa.me/34641455553?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20Micropigmentaci%C3%B3n%20y%20Microblading" target="_blank" rel="noopener">contactar por WhatsApp</a>.</p></details>
   </li>
   <li id="facial" class="rv"><strong class="srv-t">Limpieza Facial y Corporal:</strong>
