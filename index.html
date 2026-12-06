@@ -203,8 +203,8 @@ body{padding-bottom:56px}
 .srv-badge{position:absolute;left:-22px;bottom:-26px;max-width:80%;background:var(--dark);padding:24px 34px;font-family:'Playfair Display',serif;font-size:var(--fs-title);font-weight:400;line-height:1.3;color:var(--ivory);box-shadow:0 10px 28px rgba(0,0,0,.22)}
 .srv-badge em{font-style:italic;color:var(--gold)}
 /* ── MEJORAS DE DISEÑO ── */
-.hero-cta{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;margin-top:22px;padding:15px 40px;background:var(--gold);color:var(--dark);font-size:12px;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;font-weight:600;opacity:0;animation:up .9s ease .7s forwards;transition:background .3s,color .3s}
-.hero-cta:hover{background:#fff;color:var(--gold-deep)}
+.hero-cta{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;margin-top:22px;padding:15px 40px;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);color:var(--gold-deep);border-radius:999px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;font-weight:600;-webkit-tap-highlight-color:transparent;opacity:0;animation:up .9s ease .7s forwards}
+.hero-cta:hover,.hero-cta:active,.hero-cta:focus{background:rgba(255,255,255,.9);color:var(--gold-deep)}
 .hero-body{margin-bottom:6px!important}
 .hero-sub{font-family:'Playfair Display',serif;font-style:italic;font-size:var(--fs-sub);color:var(--gold-deep);line-height:1.5;margin-bottom:26px}
 @media(max-width:720px){.hero-cta{margin-top:14px;padding:12px 26px;font-size:11px;letter-spacing:.18em}}
