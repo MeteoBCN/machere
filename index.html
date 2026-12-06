@@ -119,6 +119,8 @@ nav{position:relative;z-index:200;padding:30px 24px;display:flex;align-items:cen
 .ritual-title{font-family:'Playfair Display',serif;font-size:var(--fs-display);font-weight:300;color:var(--ivory);line-height:1.1;margin-bottom:32px}
 .ritual-title em{font-style:italic;color:var(--gold)}
 .ritual-body{font-family:'Open Sans',serif;font-style:normal;font-size:var(--fs-text);color:rgba(242,235,224);line-height:1.8;font-weight:300;margin-bottom:0}
+.ritual-open{font-family:'Playfair Display',serif;font-style:italic;font-size:var(--fs-title);font-weight:300;line-height:1.4;color:var(--gold);margin-bottom:44px;max-width:30ch}
+.ritual-close{font-family:'Playfair Display',serif;font-style:italic;font-size:var(--fs-sub);font-weight:300;line-height:1.5;color:var(--gold);margin-top:32px}
 .ritual-steps{display:flex;flex-direction:column}
 .step{display:flex;gap:28px;padding:28px 0;border-bottom:1px solid rgba(201,169,110,.1);align-items:flex-start}
 .step:first-child{border-top:1px solid rgba(201,169,110,.1)}
@@ -205,8 +207,6 @@ body{padding-bottom:56px}
 /* ── MEJORAS DE DISEÑO ── */
 .hero-cta{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;margin-top:20px;padding:11px 30px;background:rgba(26,23,20,.22);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);color:#fff;border:1px solid rgba(255,255,255,.75);border-radius:999px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;font-weight:400;-webkit-tap-highlight-color:transparent;opacity:0;animation:up .9s ease .7s forwards}
 .hero-cta:hover,.hero-cta:active,.hero-cta:focus{background:rgba(26,23,20,.22);color:#fff;border-color:rgba(255,255,255,.75)}
-.hero-body{margin-bottom:6px!important}
-.hero-sub{font-family:'Playfair Display',serif;font-style:italic;font-size:var(--fs-sub);color:var(--gold-deep);line-height:1.5;margin-bottom:26px}
 @media(max-width:720px){.hero-cta{margin-top:12px;padding:9px 22px;font-size:11px;letter-spacing:.16em}}
 .services--rev{background:var(--ivory);border-top:1px solid var(--border)}
 .srv-foto{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;margin-bottom:18px;background:var(--ivory)}
@@ -346,8 +346,6 @@ body{padding-bottom:56px}
 <!-- HERO -->
 <section class="hero">
   <div class="hero-left">
-    <p class="hero-body rv">Creemos que la belleza no se impone, se revela.</p>
-    <p class="hero-sub rv">Bienvenida a tu santuario en Sant Vicenç dels Horts.</p>
     <ul class="hero-titles">
       <li class="rv"><a href="#alisado">Alisado Brasileño</a></li>
       <li class="rv"><a href="#extensiones">Extensiones de cabello</a></li>
@@ -435,8 +433,10 @@ body{padding-bottom:56px}
 <section class="ritual">
   <div class="ritual-inner">
     <div class="rv">
+      <p class="ritual-open">Bienvenida a tu santuario en Sant Vicenç dels Horts.</p>
       <h2 class="ritual-title">Cada visita,<br>un <em>renacer.</em></h2>
       <p class="ritual-body">Tratamiento personalizado exclusivamente para ti, con los productos y técnicas ideales para cada momento.</p>
+      <p class="ritual-close">Creemos que la belleza no se impone, se revela.</p>
     </div>
   </div>
 </section>
