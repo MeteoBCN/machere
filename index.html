@@ -24,16 +24,22 @@
   --charcoal:#2D2926;
   --muted:#B8963E;
   --border:rgba(201,169,110,0.2);
+  --text:#3B2A1A;
+  --fs-display:clamp(28px,4vw,46px);
+  --fs-title:24px;
+  --fs-sub:18px;
+  --fs-text:16px;
+  --fs-small:14px;
 }
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{font-family:'Open Sans',serif;background:var(--cream);color:var(--dark);overflow-x:hidden}
 
 /* NAV */
-nav{position:relative;left:0;right:0;z-index:200;padding:24px 70px;display:flex;align-items:center;justify-content:space-between;transition:all .5s;background:#d1ac66;backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,0.2)}
-.logo{font-family:'Playfair Display',serif;font-size:20px;font-weight:400;letter-spacing:.18em;text-decoration:none;color:#1A1714}
+nav{position:relative;z-index:200;padding:30px 24px;display:flex;align-items:center;justify-content:center;background:var(--cream);border-bottom:1px solid var(--border)}
+.logo{font-family:'Playfair Display',serif;font-size:clamp(22px,3vw,34px);font-weight:400;letter-spacing:.16em;text-decoration:none;color:#B8963E;text-align:center}
 .logo{display:flex;align-items:center;gap:14px;min-width:0}
 .logo-img{width:64px;height:64px;object-fit:contain;flex-shrink:0}
-.logo-text span{font-style:italic;color:#fff}
+.logo-text span{font-style:italic;color:#C9A96E}
 .nav-links{display:flex;gap:44px;list-style:none}
 .nav-links a{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#3d2e0f;text-decoration:none;font-weight:400;transition:color .3s}
 .nav-links a:hover{color:#fff}
@@ -41,15 +47,20 @@ nav{position:relative;left:0;right:0;z-index:200;padding:24px 70px;display:flex;
 .nav-cta:hover{background:#1A1714;color:#d1ac66}
 
 /* HERO */
-.hero{display:flex;position:relative;overflow:hidden;background:var(--cream);margin-top:0}
-.hero-left{display:flex;flex-direction:column;justify-content:center;padding:00px 80px 80px 80px;position:relative;z-index:2;width:100%}
-.hero-title{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,52px);font-weight:300;line-height:1.15;color:var(--dark);margin-top:40px;margin-bottom:36px;opacity:0;animation:up .9s ease .5s forwards}
-.hero-title em{display:block;font-style:italic;color:var(--gold)}
-.hero-body{font-family:'Open Sans',serif;font-style:italic;font-size:16px;color:#1F1005;line-height:1.9;font-weight:300;max-width:380px;margin-bottom:56px;letter-spacing:.04em;opacity:0;animation:up .9s ease .7s forwards}
-.hero-titles{list-style:none;margin:-20px 0 0;padding:0;opacity:0;animation:up .9s ease .9s forwards}
-.hero-titles li{font-family:'Playfair Display',serif;font-size:clamp(22px,2.4vw,32px);font-weight:300;color:var(--dark);line-height:1.2;padding:16px 0;border-bottom:1px solid var(--border)}
-.hero-titles li:first-child{border-top:1px solid var(--border)}
-.hero-titles li::before{content:'—';color:var(--gold);margin-right:14px}
+.hero{display:block;position:relative;background:var(--cream)}
+.hero-left{padding:40px 70px;position:relative;z-index:2;width:100%}
+.carousel-caption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:90px 70px 34px;background:linear-gradient(to top,rgba(26,23,20,.78) 0%,rgba(26,23,20,.45) 55%,rgba(26,23,20,0) 100%);color:#fff;pointer-events:none}
+.services{color:var(--text)}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(24px,4vw,46px);font-weight:300;line-height:1.12;color:#fff;margin:0 0 10px;text-shadow:0 2px 14px rgba(0,0,0,.35);opacity:0;animation:up .9s ease .3s forwards}
+.hero-title em{display:block;font-style:italic;color:#E3C88F}
+.caption-sub{font-family:'Open Sans',serif;font-style:normal;font-size:var(--fs-small);font-weight:400;letter-spacing:.03em;line-height:1.6;color:rgba(255,255,255,.95);opacity:0;animation:up .9s ease .5s forwards}
+.hero-body{font-family:'Open Sans',serif;font-style:normal;font-size:var(--fs-text);color:var(--text);line-height:1.8;font-weight:400;margin-bottom:22px;letter-spacing:.02em}
+.hero-titles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.hero-titles li{border-bottom:1px solid var(--border)}
+.hero-titles li:nth-child(-n+2){border-top:1px solid var(--border)}
+.hero-titles a{display:flex;align-items:center;font-family:'Playfair Display',serif;font-size:var(--fs-sub);font-weight:400;color:var(--dark);line-height:1.2;padding:14px 0;text-decoration:none;transition:color .3s,padding-left .3s}
+.hero-titles a:hover{color:#B8963E;padding-left:6px}
+.hero-titles a::before{content:'—';color:var(--gold);margin-right:12px}
 .hero-btns{display:flex;gap:16px;opacity:0;animation:up .9s ease .9s forwards}
 .btn-primary{font-size:9px;letter-spacing:.26em;text-transform:uppercase;background:var(--gold);color:var(--cream);padding:15px 38px;text-decoration:none;font-weight:400;transition:all .35s}
 .btn-primary:hover{background:var(--gold2)}
@@ -76,7 +87,7 @@ nav{position:relative;left:0;right:0;z-index:200;padding:24px 70px;display:flex;
 /* SERVICES */
 .services{padding:40px 70px 150px}
 .services-head{text-align:center;margin-bottom:28px}
-.services-title{font-family:'Playfair Display',serif;font-size:clamp(38px,4.2vw,62px);font-weight:300;color:var(--dark);line-height:1.1}
+.services-title{font-family:'Playfair Display',serif;font-size:var(--fs-display);font-weight:300;color:var(--dark);line-height:1.1}
 .services-title em{font-style:italic;color:var(--gold)}
 .services-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--border)}
 .srv{padding:52px 44px;border-right:1px solid var(--border);border-bottom:1px solid var(--border);position:relative;overflow:hidden;transition:background .4s}
@@ -104,9 +115,9 @@ nav{position:relative;left:0;right:0;z-index:200;padding:24px 70px;display:flex;
 .ritual::after{content:'';position:absolute;bottom:-80px;left:-80px;width:320px;height:320px;border-radius:50%;border:1px solid rgba(201,169,110,.06)}
 .ritual-inner{display:grid;grid-template-columns:1fr 1fr;gap:110px;align-items:start;position:relative;z-index:1}
 .ritual .section-tag{color:rgba(201,169,110,.65)}
-.ritual-title{font-family:'Playfair Display',serif;font-size:clamp(38px,4vw,60px);font-weight:300;color:var(--ivory);line-height:1.1;margin-bottom:32px}
+.ritual-title{font-family:'Playfair Display',serif;font-size:var(--fs-display);font-weight:300;color:var(--ivory);line-height:1.1;margin-bottom:32px}
 .ritual-title em{font-style:italic;color:var(--gold)}
-.ritual-body{font-family:'Open Sans',serif;font-style:italic;font-size:16px;color:rgba(242,235,224);line-height:1.9;font-weight:300;margin-bottom:0}
+.ritual-body{font-family:'Open Sans',serif;font-style:normal;font-size:var(--fs-text);color:rgba(242,235,224);line-height:1.8;font-weight:300;margin-bottom:0}
 .ritual-steps{display:flex;flex-direction:column}
 .step{display:flex;gap:28px;padding:28px 0;border-bottom:1px solid rgba(201,169,110,.1);align-items:flex-start}
 .step:first-child{border-top:1px solid rgba(201,169,110,.1)}
@@ -116,7 +127,7 @@ nav{position:relative;left:0;right:0;z-index:200;padding:24px 70px;display:flex;
 
 /* CONTACT */
 .contact{padding:150px 70px;display:grid;grid-template-columns:1fr 1fr;gap:110px;align-items:center;background:#000}
-.contact-title{font-family:'Playfair Display',serif;font-size:clamp(38px,4vw,60px);font-weight:300;color:var(--ivory);line-height:1.1;margin-bottom:44px}
+.contact-title{font-family:'Playfair Display',serif;font-size:var(--fs-display);font-weight:300;color:var(--ivory);line-height:1.1;margin-bottom:44px}
 .contact-title em{font-style:italic;color:var(--gold)}
 .contact-dets{display:flex;flex-direction:column;gap:28px}
 .cdet{display:flex;gap:18px;align-items:flex-start}
@@ -129,8 +140,7 @@ nav{position:relative;left:0;right:0;z-index:200;padding:24px 70px;display:flex;
 
 /* SRV PLACEHOLDER LIST */
 .srv-placeholder{list-style:none;margin:20px 0 0;padding:0}
-.srv-placeholder li{position:relative;padding-left:26px;margin-bottom:16px;font-family:'Open Sans',serif;font-size:15px;color:var(--muted);line-height:1.7;font-weight:300}
-.srv-placeholder li::before{content:'•';position:absolute;left:0;top:0;color:var(--gold);font-size:20px;line-height:1.3}
+.srv-placeholder li{position:relative;margin-bottom:16px;font-family:'Open Sans',serif;font-size:var(--fs-text);color:var(--text);line-height:1.7;font-weight:400}
 
 /* RESERVA */
 .reserva-wrap{display:flex;align-items:center;justify-content:center;padding:20px 0}
@@ -163,31 +173,30 @@ footer{background:var(--dark);padding:80px 70px 44px}
 
 /* PRECIOS dentro de cada servicio */
 .precio-card{max-width:520px;margin:14px 0 0;border:0;padding:0;background:none;color:var(--dark)}
-.precio-card h4{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;margin-top:18px}
-.precio-card p{font-size:13px;line-height:1.6;margin-top:4px;color:#1A1714;font-weight:400}
+.precio-card h4{font-family:'Playfair Display',serif;font-size:var(--fs-sub);font-weight:700;margin-top:18px}
+.precio-card p{font-size:var(--fs-small);line-height:1.6;margin-top:4px;color:var(--text);font-weight:400}
 .precio-card ul{list-style:none;margin-top:6px}
-.srv-placeholder .precio-card li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;margin:0;border-bottom:1px dotted var(--gold);font-size:14px;color:var(--dark);font-weight:400}
-.srv-placeholder .precio-card li::before{content:none}
+.srv-placeholder .precio-card li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;margin:0;border-bottom:1px dotted var(--gold);font-size:var(--fs-text);color:var(--text);font-weight:400}
 .precio-card li b{font-weight:500;white-space:nowrap}
 .precio-card .precios-nota{margin-top:14px}
 
 
 /* BARRA INFERIOR FIJA */
-body{padding-bottom:72px}
-.bottom-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;height:72px;display:flex;align-items:center;justify-content:center;background:#d1ac66;border-top:1px solid rgba(255,255,255,.3);box-shadow:0 -4px 18px rgba(0,0,0,.15);padding-bottom:env(safe-area-inset-bottom)}
-.wa-btn{box-sizing:border-box;height:50px;padding-top:0!important;padding-bottom:0!important;flex:1 1 0;max-width:210px;justify-content:center;white-space:nowrap;border-radius:999px;display:inline-flex;align-items:center;gap:10px;background:#fff;color:#A07840;text-decoration:none;font-size:11px;letter-spacing:.24em;text-transform:uppercase;padding:14px 34px;transition:background .3s,transform .2s}
+body{padding-bottom:56px}
+.bottom-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;height:56px;display:flex;align-items:center;justify-content:center;background:#d1ac66;border-top:1px solid rgba(255,255,255,.3);box-shadow:0 -4px 18px rgba(0,0,0,.15);padding-bottom:env(safe-area-inset-bottom)}
+.wa-btn{box-sizing:border-box;height:40px;padding-top:0!important;padding-bottom:0!important;flex:1 1 0;max-width:210px;justify-content:center;white-space:nowrap;border-radius:999px;display:inline-flex;align-items:center;gap:10px;background:#fff;color:#A07840;text-decoration:none;font-size:11px;letter-spacing:.24em;text-transform:uppercase;padding:14px 34px;transition:background .3s,transform .2s}
 .wa-btn:hover{background:#FAF6F0;transform:scale(1.03)}
 
 .bottom-bar{gap:12px;padding-left:12px;padding-right:12px}
-@media(max-width:720px){.wa-btn{padding:13px 16px;font-size:10px;letter-spacing:.14em}}
+@media(max-width:720px){.wa-btn{padding:0 14px;font-size:10px;letter-spacing:.12em}}
 
-.precio-card>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:14px 0;font-family:'Playfair Display',serif;font-size:17px;color:#000;font-weight:700}
+.precio-card>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:14px 0;font-family:'Playfair Display',serif;font-size:var(--fs-sub);color:#000;font-weight:700}
 .precio-card>summary::-webkit-details-marker{display:none}
 .precio-card>summary::after{color:#B8963E;content:'+';font-size:24px;line-height:1;font-weight:300;transition:transform .3s}
 .precio-card[open]>summary::after{content:'−'}
 .precio-card>summary{border-top:0;border-bottom:1px solid #B8963E}
 .precio-card[open]>summary{margin-bottom:6px}
-.srv-t{display:block;font-family:'Playfair Display',serif;font-size:26px;font-weight:400;color:#B8963E;line-height:1.2;margin-bottom:6px}
+.srv-t{display:block;font-family:'Playfair Display',serif;font-size:var(--fs-title);font-weight:400;color:#B8963E;line-height:1.2;margin-bottom:6px}
 
 .srv-video{display:block;width:100%;max-width:520px;aspect-ratio:1/1;object-fit:cover;margin:0 auto 32px;border-radius:8px;background:#1A1714}
 
@@ -195,8 +204,9 @@ body{padding-bottom:72px}
 .srv-lista li:last-child{margin-bottom:0}
 
 /* REVEAL */
-.rv{opacity:0;transform:translateY(28px);transition:opacity .85s ease,transform .85s ease}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 
 /* ANIMATIONS */
 @keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
@@ -207,10 +217,9 @@ body{padding-bottom:72px}
 
 /* Tablet & small desktop */
 @media(max-width:1100px){
-  nav{padding:24px 40px}
-  nav.stuck{padding:14px 40px}
   .nav-links{gap:28px}
-  .hero-left{padding:0px 56px 80px}
+  .hero-left{padding:36px 40px}
+  .carousel-caption{padding:80px 40px 28px}
   .about{padding:100px 40px;gap:60px}
   .services{padding:40px 40px 100px}
   .services-grid{grid-template-columns:repeat(2,1fr)}
@@ -228,29 +237,17 @@ body{padding-bottom:72px}
 /* Mobile */
 @media(max-width:720px){
   /* Nav */
-  nav{padding:20px 24px}
-  nav.stuck{padding:14px 24px}
+  nav{padding:22px 16px}
   .nav-links{display:none}
   .nav-cta{padding:10px 12px;font-size:8px;flex-shrink:0;margin-left:10px}
-  .logo{gap:8px;font-size:14px;letter-spacing:.08em}
-  .logo-img{width:46px;height:46px}
-  .logo-text span{display:block}
+  .logo{font-size:20px;letter-spacing:.1em}
 
   
-  /* Hero: single column, image as background */
-  .hero{
-    grid-template-columns:1fr;
-    height:auto;
-    position:relative;
-  }
-  .hero-left{
-    padding:0px 24px 60px;
-    z-index:2;
-    position:relative;
-  }
-  .hero-body{max-width:100%}
-  .hero-badge{width:80px;height:80px;bottom:28px;right:24px}
-  .hero-badge-text{font-size:7px}
+  /* Hero */
+  .hero-left{padding:28px 24px 36px}
+  .carousel-caption{padding:60px 20px 18px}
+  .hero-titles{grid-template-columns:1fr}
+  .hero-titles li:nth-child(2){border-top:0}
 
   /* About */
   .about{
@@ -307,7 +304,7 @@ body{padding-bottom:72px}
 
 <!-- NAV -->
 <nav id="nav">
-  <a href="#" class="logo"><span class="logo-text">Ritual<span>Esthetic & Hair</span></span></a>
+  <a href="#" class="logo"><span class="logo-text">Ritual <span>Esthetic &amp; Hair</span></span></a>
 </nav>
 
 <!-- CARRUSEL -->
@@ -315,23 +312,23 @@ body{padding-bottom:72px}
   <div class="carousel-track">
     <div class="carousel-slide"><img src="ritualprincipalpelu.jpg" alt="Ritual Esthetic &amp; Hair" draggable="false"></div>
   </div>
+  <div class="carousel-caption">
+    <h1 class="hero-title">Rituales de belleza<em>Peluquería y Estética integral.</em></h1>
+    <p class="caption-sub">Bienvenida a tu santuario en Sant Vicenç dels Horts.</p>
+  </div>
 </section>
 
 <!-- HERO -->
 <section class="hero">
   <div class="hero-left">
-    <h1 class="hero-title">
-      Rituales de belleza<br>
-      <em>Peluquería y Estética integral.</em>
-    </h1>
-    <p class="hero-body">Creemos que la belleza no se impone, se revela. Bienvenida a tu santuario en Sant Vicenç dels Horts.</p>
+    <p class="hero-body rv">Creemos que la belleza no se impone, se revela.</p>
     <ul class="hero-titles">
-      <li>Alisado Brasileño</li>
-      <li>Colorimetría</li>
-      <li>Cortes y peinados</li>
-      <li>Tratamientos faciales</li>
-      <li>Tratamientos corporales</li>
-      <li>Depilación láser y cera</li>
+      <li class="rv"><a href="#alisado">Alisado Brasileño</a></li>
+      <li class="rv"><a href="#coloracion">Colorimetría</a></li>
+      <li class="rv"><a href="#cortes">Cortes y peinados</a></li>
+      <li class="rv"><a href="#facial">Tratamientos faciales</a></li>
+      <li class="rv"><a href="#facial">Tratamientos corporales</a></li>
+      <li class="rv"><a href="#depilacion">Depilación láser y cera</a></li>
     </ul>
   </div>
 </section>
@@ -416,41 +413,41 @@ body{padding-bottom:72px}
 </section>
 
 <!-- SERVICES -->
-<section class="services" id="servicios" style="color: #000000;">
+<section class="services" id="peluqueria">
   <div class="services-head rv">
     <h2 class="services-title">Rituales<br>de <em>peluquería.</em></h2>
   </div>
-  <video class="srv-video" src="video1.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Peluquería en acción"></video>
-  <ul class="srv-placeholder srv-lista" style="color: #000000 !important;">
-  <li style="color: #000000 !important;"><strong class="srv-t">Cortes y Peinados:</strong> Desde cortes de tendencia y mantenimiento hasta peinados y recogidos para el día a día o eventos especiales.
+  <video class="srv-video rv" src="video1.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Peluquería en acción"></video>
+  <ul class="srv-placeholder srv-lista">
+  <li id="cortes" class="rv"><strong class="srv-t">Cortes y Peinados:</strong> Desde cortes de tendencia y mantenimiento hasta peinados y recogidos para el día a día o eventos especiales.
     <details class="precio-card fondo-cortes"><summary>Ver tarifas</summary><h4>Cortes</h4><p>Incluye lavado + champú + crema hidratante</p><ul><li><span>Corte Dama</span><b>25 €</b></li><li><span>Corte Tendencia</span><b>30 €</b></li></ul><h4>Peinado</h4><ul><li><span>Corto</span><b>14,99 €</b></li><li><span>Medio</span><b>19,99 €</b></li><li><span>Largo</span><b>24,99 €</b></li></ul><h4>Combos: Corte + Peinado</h4><ul><li><span>Corto</span><b>35,99 €</b></li><li><span>Medio</span><b>39,99 €</b></li><li><span>Largo</span><b>46,99 €</b></li></ul></details>
   </li>
-  <li style="color: #000000 !important;"><strong class="srv-t">Coloración:</strong> Tintes completos, baños de brillo y cobertura de canas con productos que respetan y protegen la fibra capilar.
+  <li id="coloracion" class="rv"><strong class="srv-t">Coloración:</strong> Tintes completos, baños de brillo y cobertura de canas con productos que respetan y protegen la fibra capilar.
     <details class="precio-card fondo-color"><summary>Ver tarifas</summary><h4>Color</h4><p>Lavar + Champú de tratamiento + Hidratación + Peinado</p><ul><li><span>Color</span><b>desde 34,99 €</b></li></ul><h4>Combo: Tinte de raíz + Peinado</h4><p>Lavado + Champú + Hidratación</p><ul><li><span>Corto</span><b>39,99 €</b></li><li><span>Medio</span><b>47,99 €</b></li><li><span>Largo</span><b>56,99 €</b></li></ul></details>
   </li>
-  <li style="color: #000000 !important;"><strong class="srv-t">Mechas, Balayage y Californianas:</strong> Técnicas de iluminación a medida para aportar luz, dimensión y un degradado natural o más marcado según tu gusto.
+  <li class="rv"><strong class="srv-t">Mechas, Balayage y Californianas:</strong> Técnicas de iluminación a medida para aportar luz, dimensión y un degradado natural o más marcado según tu gusto.
     <details class="precio-card fondo-mechas"><summary>Ver tarifas</summary><h4>Mechas Plata / Balayage - Californiana</h4><p>Lavar + Champú de tratamiento + Mechas + Matiz + Hidratación + Peinado</p><ul><li><span>Corto</span><b>desde 79,99 €</b></li><li><span>Medio</span><b>desde 114,99 €</b></li><li><span>Largo</span><b>desde 139,99 €</b></li></ul></details>
   </li>
-  <li style="color: #000000 !important;"><strong class="srv-t">Alisado Brasileño:</strong> Tratamiento de queratina para eliminar el encrespamiento, aportar brillo extremo y conseguir un cabello liso, suave y manejable durante meses.
+  <li id="alisado" class="rv"><strong class="srv-t">Alisado Brasileño:</strong> Tratamiento de queratina para eliminar el encrespamiento, aportar brillo extremo y conseguir un cabello liso, suave y manejable durante meses.
     <details class="precio-card fondo-alisado"><summary>Ver tarifas</summary><h4>Alisado Brasileño orgánico</h4><p>Para todo tipo de cabello: con mechas, dañados, teñidos, decolorados...</p><ul><li><span>Corto</span><b>129,99 €</b></li><li><span>Medio</span><b>159,99 €</b></li><li><span>Largo</span><b>179,99 €</b></li></ul><p class="precios-nota"><strong>Suplemento:</strong> Cabello extralargo, afro o con mucha cantidad tiene un coste adicional de 20 € a 30 € (casos complejos consultar presupuesto en el centro).</p></details>
   </li>
-  <li style="color: #000000 !important;"><strong class="srv-t">Extensiones de Cabello:</strong> Aporta volumen y longitud de forma natural con colocación profesional adaptada a tu tipo de melena.</li>
+  <li class="rv"><strong class="srv-t">Extensiones de Cabello:</strong> Aporta volumen y longitud de forma natural con colocación profesional adaptada a tu tipo de melena.</li>
 </ul>
 </section>
 
 <!-- SERVICES 2 -->
-<section class="services" id="servicios" style="color: #000000;">
+<section class="services" id="estetica">
   <div class="services-head rv">
     <h2 class="services-title">Rituales<br>de <em>estética.</em></h2>
   </div>
-  <ul class="srv-placeholder rv" style="color: #000000 !important;">
-  <li style="color: #000000 !important;"><strong style="color: #000000 !important;">Lifting y Extensiones de Pestañas:</strong> Curva y eleva tus pestañas naturales o añade longitud y volumen pelo a pelo para una mirada intensa sin necesidad de máscara.</li>
-  <li style="color: #000000 !important;"><strong style="color: #000000 !important;">Laminado de Cejas y Visagismo con Henna:</strong> Alisa, define y da forma a tus cejas según las facciones de tu rostro, rellenando huecos de forma natural y duradera.</li>
-  <li style="color: #000000 !important;"><strong style="color: #000000 !important;">Limpieza Facial y Corporal:</strong> Higiene profunda para eliminar impurezas, oxigenar la piel y devolverle su suavidad y equilibrio natural.</li>
-  <li style="color: #000000 !important;"><strong style="color: #000000 !important;">Tratamiento con Vitaminas:</strong> Cóctel revitalizante que aporta hidratación intensa, luminosidad inmediata y combate los signos de fatiga.</li>
-  <li style="color: #000000 !important;"><strong style="color: #000000 !important;">Tratamiento con Dermapen:</strong> Técnica avanzada de regeneración celular que estimula el colágeno para mejorar la textura, firmeza, marcas y líneas de expresión.</li>
-  <li style="color: #000000 !important;"><strong style="color: #000000 !important;">Depilación Láser Diodo de Alta Potencia:</strong> Eliminación del vello de forma rápida, segura y eficaz en todo tipo de pieles, con resultados duraderos desde las primeras sesiones.</li>
-  <li style="color: #000000 !important;"><strong style="color: #000000 !important;">Depilación con Cera:</strong> Método tradicional y preciso para lucir una piel suave al instante en zonas faciales y corporales.</li>
+  <ul class="srv-placeholder">
+  <li class="rv"><strong>Lifting y Extensiones de Pestañas:</strong> Curva y eleva tus pestañas naturales o añade longitud y volumen pelo a pelo para una mirada intensa sin necesidad de máscara.</li>
+  <li class="rv"><strong>Laminado de Cejas y Visagismo con Henna:</strong> Alisa, define y da forma a tus cejas según las facciones de tu rostro, rellenando huecos de forma natural y duradera.</li>
+  <li id="facial" class="rv"><strong>Limpieza Facial y Corporal:</strong> Higiene profunda para eliminar impurezas, oxigenar la piel y devolverle su suavidad y equilibrio natural.</li>
+  <li class="rv"><strong>Tratamiento con Vitaminas:</strong> Cóctel revitalizante que aporta hidratación intensa, luminosidad inmediata y combate los signos de fatiga.</li>
+  <li class="rv"><strong>Tratamiento con Dermapen:</strong> Técnica avanzada de regeneración celular que estimula el colágeno para mejorar la textura, firmeza, marcas y líneas de expresión.</li>
+  <li id="depilacion" class="rv"><strong>Depilación Láser Diodo de Alta Potencia:</strong> Eliminación del vello de forma rápida, segura y eficaz en todo tipo de pieles, con resultados duraderos desde las primeras sesiones.</li>
+  <li class="rv"><strong>Depilación con Cera:</strong> Método tradicional y preciso para lucir una piel suave al instante en zonas faciales y corporales.</li>
   </ul>
 </section>
 
@@ -466,7 +463,7 @@ body{padding-bottom:72px}
   
 <!-- BARRA INFERIOR FIJA -->
 <div class="bottom-bar">
-  <a href="https://wa.me/34641455553?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20sobre%20vuestros%20servicios" target="_blank" rel="noopener" class="wa-btn" aria-label="Contactar por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span>WhatsApp</span></a>
+  <a href="https://wa.me/34641455553?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20sobre%20vuestros%20servicios" target="_blank" rel="noopener" class="wa-btn" aria-label="Contactar por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span>WhatsApp</span></a>
   <a href="https://ritualbarber.es/reservar-cita?_gl=1*1xvnsgv*_up*MQ..*_ga*MTM3MzgyMTIxNC4xNzk2NTAyMzY1*_ga_GK1YVSH19P*czE3OTY1MDIzNjQkbzEkZzAkdDE3OTY1MDIzNjQkajYwJGwwJGgw" target="_blank" rel="noopener noreferrer" class="wa-btn res-btn">Reservar cita</a>
 </div>
 
