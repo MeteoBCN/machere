@@ -173,7 +173,7 @@ footer{background:var(--dark);padding:80px 70px 44px}
 .foot-bot a:hover{color:var(--gold)}
 
 /* PRECIOS dentro de cada servicio */
-.precio-card{max-width:520px;margin:14px 0 30px;border:1px solid var(--gold);padding:4px 20px 18px;background:#fff;color:var(--dark)}
+.precio-card{max-width:520px;margin:14px 0 30px;border:0;padding:0;background:none;color:var(--dark)}
 .precio-card h4{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;margin-top:18px}
 .precio-card p{font-size:13px;line-height:1.6;margin-top:4px;color:#1A1714;font-weight:400}
 .precio-card ul{list-style:none;margin-top:6px}
@@ -182,12 +182,6 @@ footer{background:var(--dark);padding:80px 70px 44px}
 .precio-card li b{font-weight:500;white-space:nowrap}
 .precio-card .precios-nota{margin-top:14px}
 
-/* Fotos tenues de fondo: sube estos archivos junto al index.html.
-   Para verlas más o menos, cambia .8 (más bajo = foto más visible) */
-.precio-card.fondo-cortes{background:linear-gradient(rgba(255,255,255,.8),rgba(255,255,255,.8)),url('fondo-cortes.jpg') center top/cover no-repeat,#fff}
-.precio-card.fondo-color{background:linear-gradient(rgba(255,255,255,.8),rgba(255,255,255,.8)),url('fondo-color.jpg') 40% center/cover no-repeat,#fff}
-.precio-card.fondo-mechas{background:linear-gradient(rgba(255,255,255,.8),rgba(255,255,255,.8)),url('fondo-mechas.jpg') center top/cover no-repeat,#fff}
-.precio-card.fondo-alisado{background:linear-gradient(rgba(255,255,255,.8),rgba(255,255,255,.8)),url('fondo-alisado.jpg') center/cover no-repeat,#fff}
 
 /* BARRA INFERIOR FIJA */
 body{padding-bottom:72px}
@@ -202,7 +196,9 @@ body{padding-bottom:72px}
 .precio-card>summary::-webkit-details-marker{display:none}
 .precio-card>summary::after{content:'+';font-size:24px;line-height:1;font-weight:300;transition:transform .3s}
 .precio-card[open]>summary::after{content:'−'}
-.precio-card[open]>summary{border-bottom:1px solid var(--gold)}
+.precio-card>summary{border-top:0;border-bottom:1px solid var(--gold)}
+.precio-card[open]>summary{margin-bottom:6px}
+.srv-t{display:block;font-family:'Playfair Display',serif;font-size:26px;font-weight:400;color:#B8963E;line-height:1.2;margin-bottom:6px}
 
 /* REVEAL */
 .rv{opacity:0;transform:translateY(28px);transition:opacity .85s ease,transform .85s ease}
@@ -456,19 +452,19 @@ body{padding-bottom:72px}
     <h2 class="services-title">Rituales<br>de <em>peluquería.</em></h2>
   </div>
   <ul class="srv-placeholder" style="color: #000000 !important;">
-  <li style="color: #000000 !important;"><strong style="color: #000000 !important;">Cortes y Peinados:</strong> Desde cortes de tendencia y mantenimiento hasta peinados y recogidos para el día a día o eventos especiales.
+  <li style="color: #000000 !important;"><strong class="srv-t">Cortes y Peinados:</strong> Desde cortes de tendencia y mantenimiento hasta peinados y recogidos para el día a día o eventos especiales.
     <details class="precio-card fondo-cortes"><summary>Ver tarifas</summary><h4>Cortes</h4><p>Incluye lavado + champú + crema hidratante</p><ul><li><span>Corte Dama</span><b>25 €</b></li><li><span>Corte Tendencia</span><b>30 €</b></li></ul><h4>Peinado</h4><ul><li><span>Corto</span><b>14,99 €</b></li><li><span>Medio</span><b>19,99 €</b></li><li><span>Largo</span><b>24,99 €</b></li></ul><h4>Combos: Corte + Peinado</h4><ul><li><span>Corto</span><b>35,99 €</b></li><li><span>Medio</span><b>39,99 €</b></li><li><span>Largo</span><b>46,99 €</b></li></ul></details>
   </li>
-  <li style="color: #000000 !important;"><strong style="color: #000000 !important;">Coloración:</strong> Tintes completos, baños de brillo y cobertura de canas con productos que respetan y protegen la fibra capilar.
+  <li style="color: #000000 !important;"><strong class="srv-t">Coloración:</strong> Tintes completos, baños de brillo y cobertura de canas con productos que respetan y protegen la fibra capilar.
     <details class="precio-card fondo-color"><summary>Ver tarifas</summary><h4>Color</h4><p>Lavar + Champú de tratamiento + Hidratación + Peinado</p><ul><li><span>Color</span><b>desde 34,99 €</b></li></ul><h4>Combo: Tinte de raíz + Peinado</h4><p>Lavado + Champú + Hidratación</p><ul><li><span>Corto</span><b>39,99 €</b></li><li><span>Medio</span><b>47,99 €</b></li><li><span>Largo</span><b>56,99 €</b></li></ul></details>
   </li>
-  <li style="color: #000000 !important;"><strong style="color: #000000 !important;">Mechas, Balayage y Californianas:</strong> Técnicas de iluminación a medida para aportar luz, dimensión y un degradado natural o más marcado según tu gusto.
+  <li style="color: #000000 !important;"><strong class="srv-t">Mechas, Balayage y Californianas:</strong> Técnicas de iluminación a medida para aportar luz, dimensión y un degradado natural o más marcado según tu gusto.
     <details class="precio-card fondo-mechas"><summary>Ver tarifas</summary><h4>Mechas Plata / Balayage - Californiana</h4><p>Lavar + Champú de tratamiento + Mechas + Matiz + Hidratación + Peinado</p><ul><li><span>Corto</span><b>desde 79,99 €</b></li><li><span>Medio</span><b>desde 114,99 €</b></li><li><span>Largo</span><b>desde 139,99 €</b></li></ul></details>
   </li>
-  <li style="color: #000000 !important;"><strong style="color: #000000 !important;">Alisado Brasileño:</strong> Tratamiento de queratina para eliminar el encrespamiento, aportar brillo extremo y conseguir un cabello liso, suave y manejable durante meses.
+  <li style="color: #000000 !important;"><strong class="srv-t">Alisado Brasileño:</strong> Tratamiento de queratina para eliminar el encrespamiento, aportar brillo extremo y conseguir un cabello liso, suave y manejable durante meses.
     <details class="precio-card fondo-alisado"><summary>Ver tarifas</summary><h4>Alisado Brasileño orgánico</h4><p>Para todo tipo de cabello: con mechas, dañados, teñidos, decolorados...</p><ul><li><span>Corto</span><b>129,99 €</b></li><li><span>Medio</span><b>159,99 €</b></li><li><span>Largo</span><b>179,99 €</b></li></ul><p class="precios-nota"><strong>Suplemento:</strong> Cabello extralargo, afro o con mucha cantidad tiene un coste adicional de 20 € a 30 € (casos complejos consultar presupuesto en el centro).</p></details>
   </li>
-  <li style="color: #000000 !important;"><strong style="color: #000000 !important;">Extensiones de Cabello:</strong> Aporta volumen y longitud de forma natural con colocación profesional adaptada a tu tipo de melena.</li>
+  <li style="color: #000000 !important;"><strong class="srv-t">Extensiones de Cabello:</strong> Aporta volumen y longitud de forma natural con colocación profesional adaptada a tu tipo de melena.</li>
 </ul>
 </section>
 
