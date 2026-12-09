@@ -338,6 +338,23 @@ body{padding-bottom:56px}
     text-align:center;
   }
 }
+
+/* MENU PRINCIPAL */
+.site-nav{position:sticky;top:0;z-index:300;background:var(--cream);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 40px}
+.site-logo{font-family:'Playfair Display',serif;font-size:clamp(18px,2.4vw,26px);letter-spacing:.14em;color:var(--gold-deep);text-decoration:none;display:flex;align-items:center;gap:12px}
+.site-logo img{width:48px;height:48px;object-fit:contain}
+.site-logo span em{font-style:italic;color:var(--gold)}
+.site-menu{display:flex;gap:38px;list-style:none}
+.site-menu a{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:#3d2e0f;text-decoration:none;padding:8px 0;border-bottom:1px solid transparent;transition:color .3s,border-color .3s}
+.site-menu a:hover,.site-menu a[aria-current="page"]{color:var(--gold-deep);border-bottom-color:var(--gold)}
+.menu-toggle{display:none;background:none;border:1px solid var(--gold);color:var(--gold-deep);font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:9px 16px;cursor:pointer;font-family:inherit}
+@media(max-width:900px){
+  .site-nav{padding:12px 20px;flex-wrap:wrap}
+  .menu-toggle{display:block}
+  .site-menu{display:none;flex-direction:column;gap:0;width:100%;order:3;padding-top:8px}
+  .site-menu.open{display:flex}
+  .site-menu a{display:block;padding:14px 0;border-bottom:1px solid var(--border)}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -496,6 +513,18 @@ body{padding-bottom:56px}
 </script>
 </head>
 <body>
+
+<!-- MENU -->
+<nav class="site-nav">
+  <a class="site-logo" href="index.html"><img src="icono.png" alt="" onerror="this.remove()"><span>Ritual <em>Esthetic &amp; Hair</em></span></a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menú</button>
+  <ul class="site-menu" id="menu">
+    <li><a href="index.html" aria-current="page">Inicio</a></li>
+    <li><a href="peluqueria.html">Peluquería</a></li>
+    <li><a href="estetica.html">Estética</a></li>
+    <li><a href="alisados.html">Alisados</a></li>
+  </ul>
+</nav>
 
 <!-- CARRUSEL -->
 <section class="carousel" id="carousel" aria-label="Carrusel de imágenes">
@@ -708,6 +737,8 @@ body{padding-bottom:56px}
     }
   },4000);
 })();
+// Menú móvil
+(function(){const t=document.querySelector('.menu-toggle'),m=document.getElementById('menu');if(t&&m)t.addEventListener('click',()=>{const o=m.classList.toggle('open');t.setAttribute('aria-expanded',o)});})();
 // Scroll reveal
 const obs=new IntersectionObserver(entries=>{
   entries.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),i*90);obs.unobserve(e.target)}});

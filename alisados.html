@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alisado Brasileño en Sant Vicenç dels Horts | Ritual Esthetic &amp; Hair</title>
+<meta name="description" content="Alisado brasileño orgánico en Sant Vicenç dels Horts: elimina el encrespamiento, aporta brillo y consigue un cabello liso y manejable durante meses.">
+<link rel="canonical" href="https://machere.es/alisados.html">
+<meta name="theme-color" content="#1A1714">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Open+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos-paginas.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <a class="site-logo" href="index.html"><img src="icono.png" alt="" onerror="this.remove()"><span>Ritual <em>Esthetic &amp; Hair</em></span></a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menú</button>
+  <ul class="site-menu" id="menu">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="peluqueria.html">Peluquería</a></li>
+    <li><a href="estetica.html">Estética</a></li>
+    <li><a href="alisados.html" aria-current="page">Alisados</a></li>
+  </ul>
+</nav>
+
+<header class="page-hero">
+  <p class="page-tag">Rituales de alisado</p>
+  <h1 class="page-title">Alisado brasileño,<br><em>liso y con brillo.</em></h1>
+  <p class="page-intro">Dile adiós al encrespamiento y luce un cabello suave y manejable durante meses.</p>
+</header>
+
+<main class="wrap">
+
+  <section class="feature rv" id="alisado">
+    <img class="feature-img" src="servicio-alisado.jpg" alt="Alisado brasileño" loading="lazy" onerror="this.remove()">
+    <div>
+      <h2>Alisado Brasileño <em>orgánico</em></h2>
+      <p>Tratamiento de queratina para eliminar el encrespamiento, aportar brillo extremo y conseguir un cabello liso, suave y manejable durante meses.</p>
+      <p>Apto para todo tipo de cabello: con mechas, dañados, teñidos, decolorados...</p>
+      <ul class="beneficios">
+        <li>Elimina el encrespamiento</li>
+        <li>Brillo extremo</li>
+        <li>Cabello suave y manejable</li>
+        <li>Resultado que dura meses</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="precios-box rv" id="precios">
+    <h2>Precios</h2>
+    <p>Alisado Brasileño orgánico</p>
+    <ul>
+      <li><span>Corto</span><b>129,99 €</b></li>
+      <li><span>Medio</span><b>159,99 €</b></li>
+      <li><span>Largo</span><b>179,99 €</b></li>
+    </ul>
+    <p><strong>Suplemento:</strong> cabello extralargo, afro o con mucha cantidad tiene un coste adicional de 20 € a 30 € (casos complejos, consultar presupuesto en el centro).</p>
+  </section>
+
+</main>
+
+<section class="cta">
+  <h2>Descubre tu <em>cabello liso.</em></h2>
+  <a class="btn" href="https://ritualbarber.es/reservar-cita" target="_blank" rel="noopener noreferrer">Reservar cita</a>
+  <p>Mossèn Jacint Verdaguer, 205 · Sant Vicenç dels Horts · <a href="tel:+34641455553">641 455 553</a></p>
+</section>
+
+<footer>© Ritual Esthetic &amp; Hair · <a href="index.html">Volver al inicio</a></footer>
+
+<div class="bottom-bar">
+  <a href="https://wa.me/34641455553?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20el%20alisado%20brasile%C3%B1o" target="_blank" rel="noopener" class="wa-btn" aria-label="Contactar por WhatsApp"><span>WhatsApp</span></a>
+  <a href="https://ritualbarber.es/reservar-cita" target="_blank" rel="noopener noreferrer" class="wa-btn">Reservar cita</a>
+</div>
+
+<script>
+const t=document.querySelector('.menu-toggle'),m=document.getElementById('menu');
+t.addEventListener('click',()=>{const o=m.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+const obs=new IntersectionObserver(es=>{es.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),i*90);obs.unobserve(e.target)}})},{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
