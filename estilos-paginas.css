@@ -61,6 +61,16 @@ details a:hover,.consulta a:hover{text-decoration:underline}
 .precios-box li b{font-weight:500}
 .precios-box p{font-size:14px;line-height:1.7;color:var(--text)}
 
+/* GUÍA DE LARGO */
+.guia-largo{max-width:640px;margin:0 auto 80px;text-align:center}
+.guia-largo h2{font-family:'Playfair Display',serif;font-weight:300;font-size:clamp(26px,3.2vw,36px);line-height:1.2;margin-bottom:10px}
+.guia-largo h2 em{font-style:italic;color:var(--gold-deep)}
+.guia-largo>p{font-size:16px;line-height:1.7;color:var(--text);margin-bottom:22px}
+.guia-largo a{display:block;background:var(--ivory);border:1px solid var(--border);padding:12px;border-radius:8px;transition:border-color .3s}
+.guia-largo a:hover{border-color:var(--gold)}
+.guia-largo img{display:block;width:100%;height:auto;border-radius:4px}
+.guia-largo small{display:block;margin-top:12px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep)}
+
 /* CTA */
 .cta{background:var(--dark);text-align:center;padding:70px 24px}
 .cta h2{font-family:'Playfair Display',serif;font-weight:300;font-size:clamp(26px,3.6vw,40px);color:var(--ivory);margin-bottom:28px}
